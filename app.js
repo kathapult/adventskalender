@@ -7,6 +7,7 @@
   const daySelect = $("#day-select");
   let selectedDay = dayForDate(new Date()) ?? 1;
   let entries = [];
+  let textsLoaded = false;
   let animation;
   let dateKey = "";
 
@@ -33,7 +34,10 @@
     const displayDate = day === null ? date : new Date(date.getFullYear(), 11, day);
     $("#date-label").textContent = displayDate.toLocaleDateString("de-DE", { day: "2-digit", month: "long", year: "numeric" });
     $("#date-label").dateTime = `${displayDate.getFullYear()}-${String(displayDate.getMonth() + 1).padStart(2, "0")}-${String(displayDate.getDate()).padStart(2, "0")}`;
-    door.disabled = day === null || !entries.length;
+    door.disabled = day === null || !entries[day - 1];
+    if (textsLoaded) status.textContent = day !== null && !entries[day - 1]
+      ? "Für dieses Türchen kommt noch ein Gedanke."
+      : "";
     door.setAttribute("aria-label", day ? `Türchen ${day} öffnen` : "Das erste Türchen öffnet am 1. Dezember");
     $("#door-controls").hidden = available === null;
     daySelect.value = String(selectedDay);
@@ -55,7 +59,7 @@
   }
   function openDoor(day) {
     // Every opening must respect the current date.
-    if (!Number.isInteger(day) || day < 1 || day > (dayForDate(new Date()) ?? 0)) return;
+    if (!Number.isInteger(day) || day < 1 || day > (dayForDate(new Date()) ?? 0) || !entries[day - 1]) return;
     clearInterval(animation);
     dialog.setAttribute("aria-label", entries[day - 1].category);
     $("#door-sentence").textContent = "";
@@ -78,7 +82,7 @@
     render();
     const available = dayForDate(new Date());
     const day = available === null ? null : selectedDay;
-    if (day !== null && entries.length) openDoor(day);
+    if (day !== null && entries[day - 1]) openDoor(day);
   });
   daySelect.addEventListener("change", () => { selectedDay = Number(daySelect.value); render(); });
   $("#close-dialog").addEventListener("click", () => dialog.close());
@@ -98,21 +102,24 @@
   document.addEventListener("visibilitychange", refreshDate);
   render();
 
-  async function loadEntries() {
-    const response = await fetch("./saetze.txt", { cache: "no-cache" });
-    if (!response.ok) throw new Error("saetze.txt nicht gefunden");
-    const text = await response.text();
-    return window.AdventTexts.parse(text);
-  }
-  loadEntries()
-    .then(texts => {
-      entries = texts;
-      status.textContent = "";
-      render();
-    })
-    .catch(error => {
-      status.textContent = location.protocol === "file:"
-        ? "Bitte starte die Seite mit python3 -m http.server 8000 und öffne localhost:8000."
-        : `Die Texte konnten nicht geladen werden: ${error.message}. Bitte die Textdatei prüfen und neu laden.`;
+  try {
+    // Classic scripts also load from file://, so a pulled checkout opens directly.
+    const source = window.ADVENT_TEXTS;
+    if (!Array.isArray(source) || source.length < 1 || source.length > 24) {
+      throw new Error("saetze.js braucht 1 bis 24 Einträge");
+    }
+    entries = source.map((entry, index) => {
+      if (!entry || typeof entry.kategorie !== "string" || typeof entry.text !== "string") {
+        throw new Error(`Türchen ${index + 1}: Bitte kategorie und text als Text eintragen`);
+      }
+      const category = entry.kategorie.trim();
+      const text = entry.text.trim();
+      if (text && !category) throw new Error(`Türchen ${index + 1}: Die Kategorie fehlt`);
+      return text ? { category, text } : null;
     });
+    textsLoaded = true;
+    render();
+  } catch (error) {
+    status.textContent = `Die Texte konnten nicht geladen werden: ${error.message}. Bitte saetze.js prüfen.`;
+  }
 })();
