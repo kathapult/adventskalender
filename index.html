@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Jeden Tag ein kleines Gackern. Dein Hühner-Adventskalender mit ASCII-Kunst.">
+    <title>Hühnerweihnacht · Adventskalender</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="bilder.js" defer></script>
+    <script src="texte.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <main>
+        <section class="daily" aria-labelledby="title">
+          <h1 id="title" class="sr-only">Adventskalender</h1>
+          <time id="date-label" class="date-label"></time>
+          <button id="today-door" class="today-door" type="button" aria-label="Heutiges Türchen öffnen">
+            <span class="door-star" aria-hidden="true">*</span>
+            <span id="today-number" class="today-number" aria-hidden="true"></span>
+            <pre class="daily-chicken" aria-hidden="true">   \\
+   (o&gt;
+\_//)
+ \_/_)
+  _|_</pre>
+            <span class="door-star bottom-stars" aria-hidden="true">*   *   *</span>
+          </button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+          <noscript><p>Bitte aktiviere JavaScript, um dein Türchen zu öffnen.</p></noscript>
+
+        </section>
+      </main>
+
+      <footer>
+          <div id="door-controls" class="door-controls" hidden>
+            <label for="day-select">Türchen</label>
+            <select id="day-select" aria-label="Türchen auswählen"></select>
+          </div>
+      </footer>
+    </div>
+
+    <dialog id="door-dialog" aria-label="Adventstürchen" aria-describedby="door-sentence">
+      <div class="door-content">
+        <button id="close-dialog" class="close-dialog" type="button" aria-label="Türchen schließen">[ schließen × ]</button>
+        <p id="door-category" class="door-category" hidden></p>
+        <pre id="door-art" class="door-art" role="img"></pre>
+        <p id="door-sentence" class="door-sentence"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
