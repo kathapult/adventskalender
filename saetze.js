@@ -12,7 +12,7 @@ window.ADVENT_TEXTS = [
   // 04. Dezember
   {"kategorie": "Ganz besonders toll finde ich an dir", "text": "wie du mich anguckst, wenn du tanzt **"},
   // 05. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "ein Sauerteigbrot backen!"},
   // 06. Dezember
   {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
   // 07. Dezember
