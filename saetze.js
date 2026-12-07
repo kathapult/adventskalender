@@ -14,11 +14,11 @@ window.ADVENT_TEXTS = [
   // 05. Dezember
   {"kategorie": "Das will ich mit dir machen", "text": "ein Sauerteigbrot backen!"},
   // 06. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Fängt die Henne an zu gackern, soll der Hahn sie wohl beackern."},
   // 07. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "deine klugen großen Augen und dein noch klügeres und größeres Gehirn dahinter"},
   // 08. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "eine Geschichte vorlesen."},
   // 09. Dezember
   {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
   // 10. Dezember
