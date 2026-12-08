@@ -20,13 +20,13 @@ window.ADVENT_TEXTS = [
   // 08. Dezember
   {"kategorie": "Das will ich mit dir machen", "text": "eine Geschichte vorlesen."},
   // 09. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Mach es wie die Hühner: Such dir heute ein sonniges Plätzchen."},
   // 10. Dezember
   {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
   // 11. Dezember
   {"kategorie": "Das will ich mit dir machen", "text": ""},
   // 12. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Ein bisschen Unfug hält die Seele flauschig."},
   // 13. Dezember
   {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
   // 14. Dezember
