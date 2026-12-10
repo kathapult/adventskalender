@@ -22,31 +22,31 @@ window.ADVENT_TEXTS = [
   // 09. Dezember
   {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Mach es wie die Hühner: Such dir heute ein sonniges Plätzchen."},
   // 10. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "die Klarheit und überzeugende Sanftheit in deiner Sicht auf die Dinge."},
   // 11. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "einen Berg runterkugeln."},
   // 12. Dezember
   {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Ein bisschen Unfug hält die Seele flauschig."},
   // 13. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "dass du immer deine federweichen Flügel um mich schlägst."},
   // 14. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "eine Aktzeichnung von dir ;)"},
   // 15. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Zeit für einen Keks und ein zufriedenes Gackern."},
   // 16. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "wie du dich treiben lassen kannst."},
   // 17. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "in einem See zwischen Bergen planschen."},
   // 18. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Nicht jeder Tag braucht ein goldenes Ei."},
   // 19. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "wie du Menschen begegnest :-)"},
   // 20. Dezember
   {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
   // 21. Dezember
-  {"kategorie": "Ganz besonders toll finde ich an dir", "text": ""},
+  {"kategorie": "Ganz besonders toll finde ich an dir", "text": "dein federweiches Nest auf deinem Bauch."},
   // 22. Dezember
-  {"kategorie": "Das will ich mit dir machen", "text": ""},
+  {"kategorie": "Das will ich mit dir machen", "text": "auf eine Reise gehen."},
   // 23. Dezember
   {"kategorie": "Mein Weihnachtswunsch", "text": ""},
   // 24. Dezember
