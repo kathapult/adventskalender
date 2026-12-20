@@ -42,7 +42,7 @@ window.ADVENT_TEXTS = [
   // 19. Dezember
   {"kategorie": "Ganz besonders toll finde ich an dir", "text": "wie du Menschen begegnest :-)"},
   // 20. Dezember
-  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": ""},
+  {"kategorie": "Ein bisschen Federleichtigkeit für heute", "text": "Entdecke die Kunst der Zufriedenheit durch unbeschwertes Scharren!"},
   // 21. Dezember
   {"kategorie": "Ganz besonders toll finde ich an dir", "text": "dein federweiches Nest auf deinem Bauch."},
   // 22. Dezember
